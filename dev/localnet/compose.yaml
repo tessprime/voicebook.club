@@ -24,7 +24,7 @@ x-plc-env: &plc-env
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     network_mode: host
     command: [postgres, -p, "2580", -c, listen_addresses=127.0.0.1]
     environment:
